@@ -1,0 +1,66 @@
+Retail Store SQL Project
+This project demonstrates the design and implementation of a simple retail store database using SQL. It includes the database schema, sample data, and a set of meaningful queries to analyze key business metrics.
+
+📝 Table of Contents
+Project Overview
+
+Database Schema
+
+Key Queries
+
+How to Use
+
+Conclusion
+
+1. Project Overview
+The goal of this project was to create a functional and well-structured relational database for a retail store. The database is designed to manage information about clients, product inventory, and sales orders. It can be used to answer business questions related to sales performance, customer behavior, and inventory levels.
+
+2. Database Schema
+The database consists of four interconnected tables:
+
+Clients: Stores information about the customers.
+
+ClientID (Primary Key)
+
+Inventory: Contains details about all available products.
+
+ProductID (Primary Key)
+
+Orders: Records each sales transaction.
+
+OrderID (Primary Key)
+
+ClientID (Foreign Key)
+
+OrderDetails: A junction table that links Orders and Inventory, detailing the products and quantities in each order.
+
+OrderDetailID (Primary Key)
+
+OrderID (Foreign Key)
+
+ProductID (Foreign Key)
+
+3. Key Queries
+The project includes several queries designed to provide valuable business insights. Examples include:
+
+Calculating total revenue over a specific period.
+
+Identifying top-selling products.
+
+Finding clients who haven't made a recent purchase.
+
+Listing products that are out of stock.
+
+Analyzing customer purchasing frequency.
+
+4. How to Use
+To use this project, follow these steps:
+
+Set Up Database: Execute the CREATE TABLE and INSERT statements in your SQL environment (e.g., MySQL, PostgreSQL, SQLite).
+
+Run Queries: After the tables are populated with data, run the provided queries to analyze the information.
+
+All SQL code is provided in a single .sql file for convenience.
+
+5. Conclusion
+This project serves as a practical example of database design and SQL application. The structured schema and business-focused queries demonstrate a foundational understanding of data management principles.
